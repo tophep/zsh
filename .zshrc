@@ -26,6 +26,7 @@ export PATH="$HOME/.cargo/bin:$PATH"
 
 # Claude Code
 PATH="$HOME/.local/bin:$PATH"
+alias ccode='CLAUDE_CONFIG_DIR="$HOME/.claude-private" claude'
 
 # git
 
